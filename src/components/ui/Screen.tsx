@@ -17,10 +17,11 @@ export default function Screen({ children }: ScreenProps) {
 const styles = StyleSheet.create({
   safe: {
     flex: 1,
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#0B0B0B', // 🔥 DARK MODE REAL
   },
   body: {
     flex: 1,
-    padding: 16,
+    paddingHorizontal: 16, // 🔥 mejor que padding general
+    backgroundColor: '#0B0B0B', // 🔥 evita parches blancos
   },
 });
